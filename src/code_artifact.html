@@ -787,7 +787,7 @@
   <!-- 內嵌最新抓取的市場數據 JSON (由 Python server.py 自動同步更新) -->
   <script id="embedded-market-data" type="application/json">
 {
-  "fetchedAt": "2026-12-11 14:44:06",
+  "fetchedAt": "2026-12-12 09:50:46",
   "dateLabel": "2026/12/10 收盤",
   "dataDate": "2026-12-10",
   "quoteDate": "2026-12-11",
@@ -795,16 +795,16 @@
   "marketStatus": "closed",
   "marketStatusLabel": "已收盤",
   "quoteSourceLabel": "鉅亨網即時",
-  "summary": "加權指數收 36,814 點（-2066 點 / -5.31%），成交金額 6,064 億元（20日均量比 0.70x），外資台指期淨部位 +0 口、近 5 日現貨 -1,209 億元，散戶小台＋微台綜合多空比 +0.0%（純小台 +0.0%），台積電收 2010.0 元（月線 2167.5），大盤單日融資 +42.0 億元（維持率推算 146.0%），日線 K=19.2 / D=36.1。",
-  "futuresNet": 0,
-  "futuresNetRaw": 0,
+  "summary": "加權指數收 36,814 點（-2066 點 / -5.31%），成交金額 6,197 億元（20日均量比 0.73x），外資台指期淨部位 -100,001 口、近 5 日現貨 -1,209 億元，散戶小台＋微台綜合多空比 +5.0%（純小台 -10.8%），台積電收 2010.0 元（月線 2167.5），大盤單日融資 +42.0 億元（維持率推算 153.1%），日線 K=28.1 / D=44.5。",
+  "futuresNet": -100001,
+  "futuresNetRaw": -100001,
   "spotNet5d": -1209,
   "spotNet5dRaw": -1209,
   "spotNet1d": -82.98,
   "trustNet5d": -4.1,
-  "retailMtxRatio": 0.0,
-  "retailMtxOnlyRatio": 0.0,
-  "marginMaintenanceRatio": 146.0,
+  "retailMtxRatio": 5.0,
+  "retailMtxOnlyRatio": -10.8,
+  "marginMaintenanceRatio": 153.1,
   "marginBalanceBillion": 4334.03,
   "marginChange1dBillion": 42.03,
   "marginChange5dBillion": -44.9,
@@ -812,23 +812,23 @@
   "financeStatus": "11",
   "marginStatus": "1",
   "whaleTrend": "6",
-  "kdStatus": "12",
-  "chkPanicVol": true,
+  "kdStatus": "8",
+  "chkPanicVol": false,
   "chkGovSupport": false,
   "chkDryVol": false,
   "metrics": {
     "twiiClose": 36814.39,
     "twiiChange": -2065.73,
     "twiiChangePct": -5.31,
-    "twii5dPct": -10.13,
-    "volumeBillion": 6063.75,
-    "avgVolume20dBillion": 8704.03,
-    "volumeRatio": 0.7,
+    "twii5dPct": -7.52,
+    "volumeBillion": 6196.79,
+    "avgVolume20dBillion": 8538.08,
+    "volumeRatio": 0.73,
     "kd": {
-      "k": 19.17,
-      "d": 36.09,
-      "prev_k": 28.15,
-      "prev_d": 44.55
+      "k": 28.15,
+      "d": 44.55,
+      "prev_k": 35.02,
+      "prev_d": 52.75
     },
     "tsmc": {
       "close": 2010.0,
@@ -839,19 +839,19 @@
       "ma60": 2334.1
     },
     "finance": {
-      "close": 2987.35,
-      "change_1d_pct": -2.85,
-      "change_5d_pct": -5.86,
-      "ma20": 3251.84
+      "close": 3074.86,
+      "change_1d_pct": 0.95,
+      "change_5d_pct": -4.79,
+      "ma20": 3289.72
     },
     "taifex": {
-      "txForeignNet": 0,
-      "mtxInstNet": 0,
-      "mtxTotalOi": 33147,
-      "tmfInstNet": 0,
-      "tmfTotalOi": 91869,
-      "retailMtxOnlyRatio": 0.0,
-      "retailCombinedRatio": 0.0
+      "txForeignNet": -100001,
+      "mtxInstNet": 3700,
+      "mtxTotalOi": 34289,
+      "tmfInstNet": -31891,
+      "tmfTotalOi": 94606,
+      "retailMtxOnlyRatio": -10.8,
+      "retailCombinedRatio": 5.0
     },
     "whaleStats": {
       "tdccDate": "20261120",
@@ -882,7 +882,7 @@
       "open": 222.5,
       "high": 228.0,
       "low": 220.5,
-      "volumeLots": 8496,
+      "volumeLots": 8692,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -918,13 +918,13 @@
         "totalHolders": 98573,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 3400,
-          "mainSellLots": 5393,
-          "mainNetLots": -1993,
-          "topBuyer": "港商野村",
-          "topBuyerLots": 901,
-          "topSeller": "港商麥格理",
-          "topSellerLots": 1452
+          "mainBuyLots": 2469,
+          "mainSellLots": 2427,
+          "mainNetLots": 42,
+          "topBuyer": "台灣摩根士丹利",
+          "topBuyerLots": 753,
+          "topSeller": "花旗環球",
+          "topSellerLots": 752
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -951,7 +951,7 @@
       "open": 748.0,
       "high": 752.0,
       "low": 717.0,
-      "volumeLots": 4141,
+      "volumeLots": 4236,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -987,13 +987,13 @@
         "totalHolders": 110603,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 744,
-          "mainSellLots": 710,
-          "mainNetLots": 34,
-          "topBuyer": "港商麥格理",
-          "topBuyerLots": 334,
-          "topSeller": "台灣摩根士丹利",
-          "topSellerLots": 476
+          "mainBuyLots": 1931,
+          "mainSellLots": 1902,
+          "mainNetLots": 29,
+          "topBuyer": "富邦證券",
+          "topBuyerLots": 562,
+          "topSeller": "凱基-台北",
+          "topSellerLots": 327
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -1020,7 +1020,7 @@
       "open": 118.0,
       "high": 121.0,
       "low": 118.0,
-      "volumeLots": 24907,
+      "volumeLots": 25725,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -1056,13 +1056,13 @@
         "totalHolders": 379038,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 5225,
-          "mainSellLots": 5854,
-          "mainNetLots": -629,
-          "topBuyer": "港商麥格理",
-          "topBuyerLots": 1367,
-          "topSeller": "花旗環球",
-          "topSellerLots": 1618
+          "mainBuyLots": 7480,
+          "mainSellLots": 8921,
+          "mainNetLots": -1441,
+          "topBuyer": "永豐金證券",
+          "topBuyerLots": 2791,
+          "topSeller": "台灣摩根士丹利",
+          "topSellerLots": 4088
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -1089,7 +1089,7 @@
       "open": 151.0,
       "high": 153.0,
       "low": 148.0,
-      "volumeLots": 19622,
+      "volumeLots": 20050,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -1125,13 +1125,13 @@
         "totalHolders": 342430,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 5911,
-          "mainSellLots": 5577,
-          "mainNetLots": 334,
-          "topBuyer": "美商高盛",
-          "topBuyerLots": 2520,
-          "topSeller": "美林",
-          "topSellerLots": 2108
+          "mainBuyLots": 3882,
+          "mainSellLots": 7011,
+          "mainNetLots": -3129,
+          "topBuyer": "摩根大通",
+          "topBuyerLots": 949,
+          "topSeller": "台灣摩根士丹利",
+          "topSellerLots": 2938
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -1158,7 +1158,7 @@
       "open": 263.0,
       "high": 266.5,
       "low": 259.5,
-      "volumeLots": 8467,
+      "volumeLots": 8667,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -1194,13 +1194,13 @@
         "totalHolders": 285665,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 2228,
-          "mainSellLots": 2226,
-          "mainNetLots": 2,
-          "topBuyer": "台灣摩根士丹利",
-          "topBuyerLots": 1079,
-          "topSeller": "美商高盛",
-          "topSellerLots": 879
+          "mainBuyLots": 3274,
+          "mainSellLots": 2481,
+          "mainNetLots": 793,
+          "topBuyer": "元大證券",
+          "topBuyerLots": 1034,
+          "topSeller": "台灣摩根士丹利",
+          "topSellerLots": 695
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -1227,7 +1227,7 @@
       "open": 93.7,
       "high": 95.6,
       "low": 93.7,
-      "volumeLots": 1893,
+      "volumeLots": 1972,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -1263,13 +1263,13 @@
         "totalHolders": 50758,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 939,
-          "mainSellLots": 854,
-          "mainNetLots": 85,
-          "topBuyer": "元大證券",
-          "topBuyerLots": 617,
-          "topSeller": "台灣摩根士丹利",
-          "topSellerLots": 223
+          "mainBuyLots": 1213,
+          "mainSellLots": 718,
+          "mainNetLots": 495,
+          "topBuyer": "大和國泰",
+          "topBuyerLots": 349,
+          "topSeller": "凱基-台北",
+          "topSellerLots": 124
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -1296,7 +1296,7 @@
       "open": 93.0,
       "high": 95.3,
       "low": 92.7,
-      "volumeLots": 21851,
+      "volumeLots": 26620,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -1332,13 +1332,13 @@
         "totalHolders": 395142,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 8903,
-          "mainSellLots": 5406,
-          "mainNetLots": 3497,
-          "topBuyer": "台灣摩根士丹利",
-          "topBuyerLots": 2810,
+          "mainBuyLots": 8601,
+          "mainSellLots": 8388,
+          "mainNetLots": 213,
+          "topBuyer": "港商野村",
+          "topBuyerLots": 2954,
           "topSeller": "美商高盛",
-          "topSellerLots": 1530
+          "topSellerLots": 3814
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -1365,7 +1365,7 @@
       "open": 1405.0,
       "high": 1430.0,
       "low": 1385.0,
-      "volumeLots": 3281,
+      "volumeLots": 3458,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -1401,13 +1401,13 @@
         "totalHolders": 225099,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 622,
-          "mainSellLots": 866,
-          "mainNetLots": -244,
-          "topBuyer": "新加坡商瑞銀",
-          "topBuyerLots": 128,
-          "topSeller": "元大證券",
-          "topSellerLots": 205
+          "mainBuyLots": 1370,
+          "mainSellLots": 989,
+          "mainNetLots": 381,
+          "topBuyer": "美林",
+          "topBuyerLots": 428,
+          "topSeller": "永豐金-匯立",
+          "topSellerLots": 237
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -1434,7 +1434,7 @@
       "open": 432.5,
       "high": 439.0,
       "low": 423.0,
-      "volumeLots": 1560,
+      "volumeLots": 1675,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -1470,13 +1470,13 @@
         "totalHolders": 84743,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 571,
-          "mainSellLots": 554,
-          "mainNetLots": 17,
-          "topBuyer": "新加坡商瑞銀",
-          "topBuyerLots": 258,
-          "topSeller": "美林",
-          "topSellerLots": 188
+          "mainBuyLots": 607,
+          "mainSellLots": 593,
+          "mainNetLots": 14,
+          "topBuyer": "富邦證券",
+          "topBuyerLots": 224,
+          "topSeller": "凱基-台北",
+          "topSellerLots": 113
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -1503,7 +1503,7 @@
       "open": 209.5,
       "high": 211.0,
       "low": 206.0,
-      "volumeLots": 32440,
+      "volumeLots": 34223,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -1539,13 +1539,13 @@
         "totalHolders": 1139408,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 4252,
-          "mainSellLots": 10691,
-          "mainNetLots": -6439,
-          "topBuyer": "香港上海匯豐",
-          "topBuyerLots": 1035,
-          "topSeller": "美商高盛",
-          "topSellerLots": 1979
+          "mainBuyLots": 7869,
+          "mainSellLots": 11101,
+          "mainNetLots": -3232,
+          "topBuyer": "台灣摩根士丹利",
+          "topBuyerLots": 2869,
+          "topSeller": "永豐金-匯立",
+          "topSellerLots": 3727
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -1572,7 +1572,7 @@
       "open": 2010.0,
       "high": 2035.0,
       "low": 2000.0,
-      "volumeLots": 32658,
+      "volumeLots": 39833,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -1608,13 +1608,13 @@
         "totalHolders": 3329043,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 5181,
-          "mainSellLots": 8986,
-          "mainNetLots": -3805,
-          "topBuyer": "摩根大通",
-          "topBuyerLots": 1699,
-          "topSeller": "美商高盛",
-          "topSellerLots": 2803
+          "mainBuyLots": 5886,
+          "mainSellLots": 10993,
+          "mainNetLots": -5107,
+          "topBuyer": "臺銀",
+          "topBuyerLots": 2688,
+          "topSeller": "元大證券",
+          "topSellerLots": 1889
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
@@ -1641,7 +1641,7 @@
       "open": 93.9,
       "high": 94.2,
       "low": 92.0,
-      "volumeLots": 10960,
+      "volumeLots": 11198,
       "quoteDate": "2026-12-11",
       "quoteTime": "13:30:00",
       "quoteSource": "cnyes",
@@ -1677,13 +1677,13 @@
         "totalHolders": 115679,
         "totalHoldersDelta1w": null,
         "broker": {
-          "mainBuyLots": 1709,
-          "mainSellLots": 1711,
-          "mainNetLots": -2,
-          "topBuyer": "台灣摩根士丹利",
-          "topBuyerLots": 563,
-          "topSeller": "元大證券",
-          "topSellerLots": 830
+          "mainBuyLots": 2887,
+          "mainSellLots": 5215,
+          "mainNetLots": -2328,
+          "topBuyer": "元大證券",
+          "topBuyerLots": 998,
+          "topSeller": "美商高盛",
+          "topSellerLots": 3418
         },
         "chipSignal": "neutral",
         "chipLabel": "籌碼拉鋸換手"
